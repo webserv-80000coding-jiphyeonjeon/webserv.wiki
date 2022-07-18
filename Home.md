@@ -30,7 +30,7 @@ ci: 👷 프로젝트 자동화 설정 #1
 - feat:✨ 새로운 코드 추가
 - fix:🐛 버그 수정
 - docs:📝 문서 수정
-- style:🚨 norm 수정
+- style: 🎨 서식 수정
 - refactor:♻️ 코드 리팩토링
 - test:🧪 테스트 코드
 - chore:✏️ 자잘한 수정
