@@ -27,12 +27,12 @@ ci: 👷 프로젝트 자동화 설정 #1
 ```
 
 #### type & gitmoji
-- feat:✨ 새로운 코드 추가
+- feat:✨ 새로운 기능 추가
 - fix:🐛 버그 수정
 - docs:📝 문서 수정
-- style: 🎨 서식 수정
+- style: 🎨 스타일 관련 기능 (formatting, ; 누락, 코드 자체 변경은 없을 경우)
 - refactor:♻️ 코드 리팩토링
-- test:🧪 테스트 코드
+- test:🧪 테스트 코드, 리팩토링 테스트 코드
 - chore:✏️ 자잘한 수정
 - ci:👷 github action / project 설정
 
